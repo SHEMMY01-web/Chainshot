@@ -108,8 +108,8 @@ export const CANONICAL_PUZZLES: PuzzleRecipe[] = [
     solutionCuts: [
       {
         kind: 'line',
-        start: { x: 0.1, y: 0.6 },
-        end: { x: 0.5, y: 0.88 },
+        start: { x: 0.0, y: 0.65 },
+        end: { x: 0.5, y: 0.9 },
         discardSide: 'left',
       },
     ],
@@ -147,8 +147,8 @@ export const CANONICAL_PUZZLES: PuzzleRecipe[] = [
     solutionCuts: [
       {
         kind: 'curve',
-        start: { x: 0.5, y: 0.15 },
-        end: { x: 0.5, y: 0.5 },
+        start: { x: 0.5, y: 0.12 },
+        end: { x: 0.42, y: 0.5 },
         control: { x: 0.1, y: 0.2 },
         discardSide: 'left',
       },
@@ -268,14 +268,15 @@ export const CANONICAL_PUZZLES: PuzzleRecipe[] = [
     solutionCuts: [
       {
         kind: 'line',
-        start: { x: 0.5, y: 0.15 },
-        end: { x: 0.32, y: 0.32 },
+        start: { x: 0.5, y: 0.1 },
+        end: { x: 0.26, y: 0.26 },
         discardSide: 'left',
       },
       {
-        kind: 'line',
-        start: { x: 0.42, y: 0.42 },
-        end: { x: 0.25, y: 0.5 },
+        kind: 'curve',
+        start: { x: 0.26, y: 0.26 },
+        end: { x: 0.12, y: 0.5 },
+        control: { x: 0.22, y: 0.35 },
         discardSide: 'left',
       },
     ],
@@ -366,14 +367,14 @@ export const CANONICAL_PUZZLES: PuzzleRecipe[] = [
     solutionCuts: [
       {
         kind: 'line',
-        start: { x: 0.5, y: 0.15 },
-        end: { x: 0.38, y: 0.38 },
+        start: { x: 0.5, y: 0.12 },
+        end: { x: 0.24, y: 0.24 },
         discardSide: 'left',
       },
       {
         kind: 'line',
-        start: { x: 0.38, y: 0.38 },
-        end: { x: 0.15, y: 0.5 },
+        start: { x: 0.24, y: 0.24 },
+        end: { x: 0.12, y: 0.5 },
         discardSide: 'left',
       },
     ],
