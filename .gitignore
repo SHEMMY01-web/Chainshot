@@ -16,5 +16,9 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
+# Agent design docs
+docs/
+
 
 # docs
+docs/*
