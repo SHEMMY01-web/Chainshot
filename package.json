@@ -1,6 +1,6 @@
 {
   "private": true,
-  "name": "snip-and-unfold",
+  "name": "chainshot",
   "version": "0.0.0",
   "license": "BSD-3-Clause",
   "type": "module",
@@ -8,11 +8,13 @@
     "build": "vite build",
     "deploy": "npm run test:types && npm run lint && devvit upload",
     "dev": "devvit playtest",
+    "dev:local": "npm run build && node serve.cjs",
     "launch": "npm run deploy && devvit publish",
     "lint": "eslint 'src/**/*.{ts,tsx}'",
     "login": "devvit login",
     "prettier": "prettier --write .",
     "test:types": "tsc --build",
+    "type-check": "tsc --build",
     "test:unit": "node --import tsx --test \"src/**/*.test.ts\""
   },
   "engines": {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "snip-and-unfold",
+  "name": "bankshot-web",
   "post": {
     "dir": "dist/client",
     "entrypoints": {
@@ -20,8 +20,8 @@
   "menu": {
     "items": [
       {
-        "label": "Create Snip & Unfold Post",
-        "description": "Create a new daily Snip & Unfold kirigami post",
+        "label": "Create Bankshot Daily Post",
+        "description": "Create a new daily Bankshot ricochet post",
         "location": "subreddit",
         "forUserType": "moderator",
         "endpoint": "/internal/menu/post-create"
@@ -31,5 +31,8 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "bankshot_web_dev"
   }
 }
