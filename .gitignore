@@ -18,6 +18,7 @@ Thumbs.db
 
 # Agent design docs
 docs/
+.agents/
 
 
 # docs
